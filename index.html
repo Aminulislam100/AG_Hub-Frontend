@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  </head>
+  <body>
+    <header class="sticky-top">
+      <nav class="container navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html"
+            ><span class="text-success fw-bold">AG_</span>Hub</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="farming_guide.html">Farming Guides</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="crops.html">Crops</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pest_control.html">Pest Control</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact Us</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-1"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container py-5">
+        <div class="row">
+          <div class="col-12 col-md-6" data-aos="fade-right">
+            <h1 class="display-4 fw-bold mb-3 mt-5 pt-5">
+              Your Trusted Agricultural Information Hub
+            </h1>
+            <p class="lead mb-4">
+              Empowering farmers and enthusiasts with the latest insights, tips,
+              and data to grow smarter and sustainably.
+            </p>
+            <div
+              class="d-flex justify-content-center justify-content-md-start gap-3"
+            >
+              <a href="farming_guide.html" class="btn btn-success btn px-4"
+                >Explore Resources</a
+              >
+              <a href="contact.html" class="btn btn-outline-success btn px-4"
+                >Join Community</a
+              >
+            </div>
+          </div>
+          <div class="col-12 col-md-6" data-aos="fade-left">
+            <img src="rice.png" alt="rice" class="img-fluid" />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Farming Guides -->
+    <section class="container py-5" data-aos="fade-up">
+      <div class="row g-2">
+        <div class="col-12 text-success text-center">
+          <h2>Farming Guides</h2>
+        </div>
+      </div>
+      <div class="row mt-5">
+        <div class="col-12 col-md-4 mb-3 mb-sm-0">
+          <div class="card text-center">
+            <div class="card-body">
+              <div class="ratio ratio-16x9">
+                <iframe
+                  src="https://youtube.com/embed/K105xluiB8s?si=HcWNdTTfyXXr2DBN"
+                  title="YouTube video"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <h5 class="card-title">Guide 1</h5>
+              <a href="#" class="btn btn-success">read more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card text-center">
+            <div class="card-body">
+              <div class="ratio ratio-16x9">
+                <iframe
+                  src="https://youtube.com/embed/LGF33NN4B8U?si=p8isnodZW1nwWlgU"
+                  title="YouTube video"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <h5 class="card-title">Guide 2</h5>
+              <a href="#" class="btn btn-success">read more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card text-center">
+            <div class="card-body">
+              <div class="ratio ratio-16x9">
+                <iframe
+                  src="https://youtube.com/embed/mw-S5V2gTHA?si=JAxg4Wt38DMJQOu-"
+                  title="YouTube video"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <h5 class="card-title">Guide 3</h5>
+              <a href="#" class="btn btn-success">read more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Crop Details -->
+
+    <section class="container py-5">
+      <div class="row">
+        <div class="col-12 text-success text-center"><h2>Crop Details</h2></div>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-12 col-md-4">
+          <div class="card">
+            <img
+              src="mango.jpg"
+              class="card-img-top img-fluid"
+              style="height: 200px"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Mango</h5>
+              <p class="card-text">Sweet tropical fruit with juicy flesh.</p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Orchid</li>
+              <li class="list-group-item">Well-drained</li>
+              <li class="list-group-item">Handpicked</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card">
+            <img
+              src="strawberry.jpg"
+              class="card-img-top img-fluid"
+              style="height: 200px"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">straberry</h5>
+              <p class="card-text">
+                Small, red, juicy berry with sweet flavor.
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Raised Beds</li>
+              <li class="list-group-item">Sandy Loam</li>
+              <li class="list-group-item">Handpicked</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card">
+            <img
+              src="jackfruit.jpg"
+              class="card-img-top img-fluid"
+              style="height: 200px"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">jackfruit</h5>
+              <p class="card-text">
+                Large tropical fruit with sweet yellow flesh
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Orchard</li>
+              <li class="list-group-item">Loamy</li>
+              <li class="list-group-item">Manual</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card">
+            <img
+              src="dragon.jpg"
+              class="card-img-top img-fluid"
+              style="height: 200px"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Dragon Fruit</h5>
+              <p class="card-text">
+                Large tropical fruit with sweet yellow flesh
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Trellis</li>
+              <li class="list-group-item">sandy</li>
+              <li class="list-group-item">ahndpicked</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card">
+            <img
+              src="rice.png"
+              class="card-img-top img-fluid"
+              style="height: 200px"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Rice</h5>
+              <p class="card-text">Staple grain grown in flooded fields.</p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Paddy</li>
+              <li class="list-group-item">Clayey</li>
+              <li class="list-group-item">Manual</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card">
+            <img
+              src="cane.jpg"
+              class="card-img-top img-fluid"
+              style="height: 200px"
+              alt="..."
+            />
+            <div class="card-body">
+              <h5 class="card-title">Suger Cane</h5>
+              <p class="card-text">
+                Tall tropical grass producing sweet juice.
+              </p>
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">Row planting</li>
+              <li class="list-group-item">Loamy</li>
+              <li class="list-group-item">Mechanical</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pest Control -->
+    <section class="container py-5">
+      <div class="row">
+        <div class="col-12 text-success text-center"><h2>Pest Control</h2></div>
+      </div>
+      <div class="row mt-5">
+        <div class="col-12 col-md-4 mb-3 mb-sm-0">
+          <div class="card text-center">
+            <div class="card-body">
+              <h5 class="card-title">Stem borer (Rice)</h5>
+              <p class="card-text">
+                <b>Detection Signs:</b> Deadheart in young plants, white empty
+                panicles
+              </p>
+              <a href="#" class="btn btn-success">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card text-center">
+            <div class="card-body">
+              <h5 class="card-title">Blast disease (Rice)</h5>
+              <p class="card-text">
+                <b>Detection Signs:</b> Diamond-shaped lesions on leaves with
+                gray centers
+              </p>
+              <a href="#" class="btn btn-success">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card text-center">
+            <div class="card-body">
+              <h5 class="card-title">Top borer (Sugar cane)</h5>
+              <p class="card-text">
+                <b>Detection Signs:</b> Drying of central shoot, bored holes in
+                cane
+              </p>
+              <a href="#" class="btn btn-success">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="container-fluid">
+      <div class="row text-bg-success text-center py-2">
+        <p>Copyright @ AG_Hub</p>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

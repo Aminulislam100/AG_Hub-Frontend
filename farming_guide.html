@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <header class="container">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html"
+            ><span class="text-success fw-bold">AG_</span>Hub</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="farming_guide.html"
+                  >Farming Guides</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="crops.html">Crops</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pest_control.html">Pest Control</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact Us</a>
+              </li>
+            </ul>
+            <form class="d-flex" role="search">
+              <input
+                class="form-control me-1"
+                type="search"
+                placeholder="Search"
+                aria-label="Search"
+              />
+              <button class="btn btn-outline-success" type="submit">
+                Search
+              </button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- Farming Guides -->
+    <section class="container py-5">
+      <div class="row g-2">
+        <div class="col-12 text-success text-center">
+          <h2>Farming Guides</h2>
+        </div>
+      </div>
+      <div class="row mt-5">
+        <div class="col-12 col-md-4 mb-3 mb-sm-0">
+          <div class="card text-center">
+            <div class="card-body">
+              <div class="ratio ratio-16x9">
+                <iframe
+                  src="https://youtube.com/embed/K105xluiB8s?si=HcWNdTTfyXXr2DBN"
+                  title="YouTube video"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <h5 class="card-title">Guide 1</h5>
+              <a href="#" class="btn btn-success">read more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card text-center">
+            <div class="card-body">
+              <div class="ratio ratio-16x9">
+                <iframe
+                  src="https://youtube.com/embed/LGF33NN4B8U?si=p8isnodZW1nwWlgU"
+                  title="YouTube video"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <h5 class="card-title">Guide 2</h5>
+              <a href="#" class="btn btn-success">read more</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card text-center">
+            <div class="card-body">
+              <div class="ratio ratio-16x9">
+                <iframe
+                  src="https://youtube.com/embed/mw-S5V2gTHA?si=JAxg4Wt38DMJQOu-"
+                  title="YouTube video"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <h5 class="card-title">Guide 3</h5>
+              <a href="#" class="btn btn-success">read more</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="container my-5">
+        <ul
+          class="nav nav-tabs justify-content-center"
+          id="myTab"
+          role="tablist"
+        >
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link active"
+              id="home-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#home"
+              type="button"
+              role="tab"
+              aria-controls="home"
+              aria-selected="true"
+            >
+              Crop Types
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="profile-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#profile"
+              type="button"
+              role="tab"
+              aria-controls="profile"
+              aria-selected="false"
+            >
+              Seasons
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="contact-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#contact"
+              type="button"
+              role="tab"
+              aria-controls="contact"
+              aria-selected="false"
+            >
+              Methods
+            </button>
+          </li>
+        </ul>
+
+        <div class="tab-content mt-3" id="myTabContent">
+          <div
+            class="tab-pane fade show active"
+            id="home"
+            role="tabpanel"
+            aria-labelledby="home-tab"
+          >
+            <section class="container">
+              <div class="row mt-5">
+                <div class="col-12 col-md-4 mb-3 mb-sm-0">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <div class="ratio ratio-16x9">
+                        <iframe
+                          src="https://youtube.com/embed/K105xluiB8s?si=HcWNdTTfyXXr2DBN"
+                          title="YouTube video"
+                          allowfullscreen
+                        ></iframe>
+                      </div>
+                      <h5 class="card-title">Watermelon</h5>
+                      <a href="#" class="btn btn-success">read more</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-4">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <div class="ratio ratio-16x9">
+                        <iframe
+                          src="https://youtube.com/embed/LGF33NN4B8U?si=p8isnodZW1nwWlgU"
+                          title="YouTube video"
+                          allowfullscreen
+                        ></iframe>
+                      </div>
+                      <h5 class="card-title">Spnich</h5>
+                      <a href="#" class="btn btn-success">read more</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-4">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <div class="ratio ratio-16x9">
+                        <iframe
+                          src="https://youtube.com/embed/mw-S5V2gTHA?si=JAxg4Wt38DMJQOu-"
+                          title="YouTube video"
+                          allowfullscreen
+                        ></iframe>
+                      </div>
+                      <h5 class="card-title">Gourd</h5>
+                      <a href="#" class="btn btn-success">read more</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="profile"
+            role="tabpanel"
+            aria-labelledby="profile-tab"
+          >
+            <section class="container">
+              <div class="row mt-5">
+                <div class="col-12 col-md-4 mb-3 mb-sm-0">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <div class="ratio ratio-16x9">
+                        <iframe
+                          src="https://youtube.com/embed/K105xluiB8s?si=HcWNdTTfyXXr2DBN"
+                          title="YouTube video"
+                          allowfullscreen
+                        ></iframe>
+                      </div>
+                      <h5 class="card-title">Summer</h5>
+                      <a href="#" class="btn btn-success">read more</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-4">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <div class="ratio ratio-16x9">
+                        <iframe
+                          src="https://youtube.com/embed/LGF33NN4B8U?si=p8isnodZW1nwWlgU"
+                          title="YouTube video"
+                          allowfullscreen
+                        ></iframe>
+                      </div>
+                      <h5 class="card-title">All Seasons</h5>
+                      <a href="#" class="btn btn-success">read more</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-4">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <div class="ratio ratio-16x9">
+                        <iframe
+                          src="https://youtube.com/embed/mw-S5V2gTHA?si=JAxg4Wt38DMJQOu-"
+                          title="YouTube video"
+                          allowfullscreen
+                        ></iframe>
+                      </div>
+                      <h5 class="card-title">Winter</h5>
+                      <a href="#" class="btn btn-success">read more</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div
+            class="tab-pane fade"
+            id="contact"
+            role="tabpanel"
+            aria-labelledby="contact-tab"
+          >
+            <section class="container">
+              <div class="row mt-5">
+                <div class="col-12 col-md-4 mb-3 mb-sm-0">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <div class="ratio ratio-16x9">
+                        <iframe
+                          src="https://youtube.com/embed/K105xluiB8s?si=HcWNdTTfyXXr2DBN"
+                          title="YouTube video"
+                          allowfullscreen
+                        ></iframe>
+                      </div>
+                      <h5 class="card-title">Machine</h5>
+                      <a href="#" class="btn btn-success">read more</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-4">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <div class="ratio ratio-16x9">
+                        <iframe
+                          src="https://youtube.com/embed/LGF33NN4B8U?si=p8isnodZW1nwWlgU"
+                          title="YouTube video"
+                          allowfullscreen
+                        ></iframe>
+                      </div>
+                      <h5 class="card-title">Green House</h5>
+                      <a href="#" class="btn btn-success">read more</a>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-4">
+                  <div class="card text-center">
+                    <div class="card-body">
+                      <div class="ratio ratio-16x9">
+                        <iframe
+                          src="https://youtube.com/embed/mw-S5V2gTHA?si=JAxg4Wt38DMJQOu-"
+                          title="YouTube video"
+                          allowfullscreen
+                        ></iframe>
+                      </div>
+                      <h5 class="card-title">Manual</h5>
+                      <a href="#" class="btn btn-success">read more</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Effective Farming -->
+    <section class="container">
+      <div class="row g-2">
+        <div class="col-12 text-success text-center">
+          <h2>Best Practices For Efective Farming</h2>
+        </div>
+      </div>
+      <div class="row mt-5">
+        <div class="card mb-3">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="https://picsum.photos/1920/1080?strawberry"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">tip 1</h5>
+                <p class="card-text">
+                  This is a wider card with supporting text below as a natural
+                  lead-in to additional content. This content is a little bit
+                  longer.
+                </p>
+                <p class="card-text">
+                  <small class="text-body-secondary"
+                    >Last updated 3 mins ago</small
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card mb-3">
+          <div class="row g-0">
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">tip 2</h5>
+                <p class="card-text">
+                  This is a wider card with supporting text below as a natural
+                  lead-in to additional content. This content is a little bit
+                  longer.
+                </p>
+                <p class="card-text">
+                  <small class="text-body-secondary"
+                    >Last updated 3 mins ago</small
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <img
+                src="https://picsum.photos/1920/1080?mango"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+          </div>
+        </div>
+        <div class="card mb-3">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img
+                src="https://picsum.photos/1920/1080?farming"
+                class="img-fluid rounded-start"
+                alt="..."
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h5 class="card-title">tip 3</h5>
+                <p class="card-text">
+                  This is a wider card with supporting text below as a natural
+                  lead-in to additional content. This content is a little bit
+                  longer.
+                </p>
+                <p class="card-text">
+                  <small class="text-body-secondary"
+                    >Last updated 3 mins ago</small
+                  >
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="container">
+      <div class="row g-2">
+        <div class="col-12 text-success text-center">
+          <h2>Farming Guides</h2>
+        </div>
+      </div>
+      <div class="accordion mt-5 mb-5" id="accordionExample">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseOne"
+              aria-expanded="true"
+              aria-controls="collapseOne"
+            >
+              tips 1
+            </button>
+          </h2>
+          <div
+            id="collapseOne"
+            class="accordion-collapse collapse show"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              <strong>This is the first item’s accordion body.</strong> It is
+              shown by default, until the collapse plugin adds the appropriate
+              classes that we use to style each element. These classes control
+              the overall appearance, as well as the showing and hiding via CSS
+              transitions. You can modify any of this with custom CSS or
+              overriding our default variables. It’s also worth noting that just
+              about any HTML can go within the <code>.accordion-body</code>,
+              though the transition does limit overflow.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseTwo"
+              aria-expanded="false"
+              aria-controls="collapseTwo"
+            >
+              tips 2
+            </button>
+          </h2>
+          <div
+            id="collapseTwo"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              <strong>This is the second item’s accordion body.</strong> It is
+              hidden by default, until the collapse plugin adds the appropriate
+              classes that we use to style each element. These classes control
+              the overall appearance, as well as the showing and hiding via CSS
+              transitions. You can modify any of this with custom CSS or
+              overriding our default variables. It’s also worth noting that just
+              about any HTML can go within the <code>.accordion-body</code>,
+              though the transition does limit overflow.
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button
+              class="accordion-button collapsed"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#collapseThree"
+              aria-expanded="false"
+              aria-controls="collapseThree"
+            >
+              tips 3
+            </button>
+          </h2>
+          <div
+            id="collapseThree"
+            class="accordion-collapse collapse"
+            data-bs-parent="#accordionExample"
+          >
+            <div class="accordion-body">
+              <strong>This is the third item’s accordion body.</strong> It is
+              hidden by default, until the collapse plugin adds the appropriate
+              classes that we use to style each element. These classes control
+              the overall appearance, as well as the showing and hiding via CSS
+              transitions. You can modify any of this with custom CSS or
+              overriding our default variables. It’s also worth noting that just
+              about any HTML can go within the <code>.accordion-body</code>,
+              though the transition does limit overflow.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="container-fluid">
+      <div class="row text-bg-success text-center py-2">
+        <p>Copyright @ AG_Hub</p>
+      </div>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
